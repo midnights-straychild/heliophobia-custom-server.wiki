@@ -6,24 +6,15 @@
 
 **Updated**
 
-* Agricraft
-* Applie Milk and Tea
-* Applied Energistics 2
-* Aroma Backup
-* Autopackager
-* BiblioCraft
-* BiomesOPlenty
-* BloodMagic
-* Buildcraft
-
+* a lot
 
 **Added**
 
-CoFH Tweaks
-MetaCycler
-Project Red: Fabrication
-Thaumic Exploration
-Thermal Dynamics
+* CoFH Tweaks
+* MetaCycler
+* Project Red: Fabrication
+* Thaumic Exploration
+* Thermal Dynamics
 
 **Removed**
 
@@ -32,9 +23,6 @@ Thermal Dynamics
 ## Mod Liste
 
 (Stand 1.3.1)
-
-
-
 
 [AdvancedSolarPanel-3.5.1](http://forum.industrial-craft.net/index.php?page=Thread&threadID=3291)
 
