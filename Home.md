@@ -19,7 +19,11 @@
 
 **Added**
 
-
+CoFH Tweaks
+MetaCycler
+Project Red: Fabrication
+Thaumic Exploration
+Thermal Dynamics
 
 **Removed**
 
@@ -72,7 +76,9 @@
 
 [CodeChickenCore-1.0.7.47-universal](http://www.curse.com/mc-mods/minecraft/222213-codechickencore)
 
-[CoFHCore-[1.7.10]3.1.0-323](http://www.curse.com/mc-mods/minecraft/cofhcore)
+[CoFHCore-3.1.0-323](http://www.curse.com/mc-mods/minecraft/cofhcore)
+
+[CoFHTweaks-1.1.1-85](http://www.curse.com/mc-mods/minecraft/230020-cofhtweaks/2279744)
 
 [ComputerCraft1.75](http://www.curse.com/mc-mods/minecraft/computercraft)
 
@@ -90,13 +96,9 @@
 
 [Farseek-1.0.10](http://www.curse.com/mc-mods/minecraft/229708-farseek)
 
-
-
 [Forbidden Magic-1.7.10-0.573](http://www.curse.com/mc-mods/minecraft/224237-forbidden-magic)
 
 [forestry_1.7.10-4.2.7.55](http://www.curse.com/mc-mods/minecraft/forestry)
-
-
 
 [funky-locomotion-1.7.10-beta-7](http://www.curse.com/mc-mods/minecraft/224190-funky-locomotion)
 
@@ -118,134 +120,144 @@
 
 [industrialcraft-2-2.2.667-experimental](http://wiki.industrial-craft.net)
 
-[INpureCore-1.0.0B8-49]()
+[INpureCore-1.0.0B9-62](http://www.curse.com/mc-mods/minecraft/223792-inpurecore)
 
-[InventoryTweaks-1.59-dev-152]()
+[InventoryTweaks-1.59-dev-152](http://www.curse.com/mc-mods/minecraft/223094-inventory-tweaks)
 
-[ironchest-6.0.62.742-universal]()
+[ironchest-6.0.62.742-universal](http://www.curse.com/mc-mods/minecraft/228756-iron-chests)
 
-[Jabba-1.2.0a]()
+[Jabba-1.2.1a](http://www.curse.com/mc-mods/minecraft/jabba)
 
-[JourneyMap5.0.1_Unlimited_MC]()
+[journeymap-1.7.10-5.1.3-unlimited](http://www.curse.com/mc-mods/minecraft/journeymap-32274)
 
-[malisiscore-0.12.8]()
+[malisiscore-0.12.8](http://www.curse.com/mc-mods/minecraft/223891-malisisdoors)
 
-[malisisdoors-1.9.4]()
+[malisisdoors-1.9.4](http://www.curse.com/mc-mods/minecraft/223896-malisiscore)
 
-[Mekanism-8.1.7.252]()
+[Mekanism-8.1.8.258](http://aidancbrady.com/mekanism/)
 
-[MekanismGenerators-8.1.7.252]()
+[MekanismGenerators-8.1.8.258](http://aidancbrady.com/mekanism/)
 
-[MekanismTools-8.1.7.252]()
+[MekanismTools-8.1.8.258](http://aidancbrady.com/mekanism/)
 
-[MineFactoryReloaded-2.8.0RC6-43]()
+[MineFactoryReloaded-2.8.1-174](http://www.curse.com/mc-mods/minecraft/minefactory-reloaded)
 
-[MineTweaker3-3.0.10B]()
+[MineTweaker3-3.0.10B](http://www.curse.com/mc-mods/minecraft/224029-minetweaker3)
 
-[MobiusCore-1.2.3]()
+[MobiusCore-1.2.5](http://www.curse.com/mc-mods/minecraft/mobiuscore)
 
-[ModTweaker2-0.9.4]()
+[ModTweaker2-0.9.5](http://www.curse.com/mc-mods/minecraft/220954-modtweaker)
 
-[mystcraft-0.11.0.00]()
+[mystcraft-0.12.3.01](http://www.curse.com/mc-mods/minecraft/224599-mystcraft)
 
-[neiaddons-mc1710-1.12.3.11]()
+[neiaddons-1.12.14.40](http://www.curse.com/mc-mods/minecraft/nei-addons)
 
-[NEIIntegration-1.0.5]()
+[NEIIntegration-1.1.1](http://www.curse.com/mc-mods/minecraft/225251-nei-integration)
 
-[NotEnoughItems-1.0.5.118-universal]()
+[NotEnoughItems-1.0.5.118-universal](http://www.curse.com/mc-mods/minecraft/222211-notenoughitems)
 
-[NotEnoughKeys-1.0.0b29]()
+[NotEnoughKeys-3.0.0b45-dev-universal](http://www.curse.com/mc-mods/minecraft/224614-notenoughkeys)
 
-[OCJS]()
+[OpenBlocks-1.5](http://www.curse.com/mc-mods/minecraft/228816-openblocks)
 
-[OpenBlocks-1.5]()
+[OpenComputers-1.5.21.39-universal](http://www.curse.com/mc-mods/minecraft/223008-opencomputers)
 
-[OpenComputers-1.5.21.39-universal]()
+[OpenLights-OC1.4-0.1.0.22](http://www.curse.com/mc-mods/minecraft/223008-opencomputers)
 
-[OpenLights-OC1.4-0.1.0.22]()
+[OpenModsLib-0.9](http://www.curse.com/mc-mods/minecraft/223008-opencomputers)
 
-[OpenModsLib-0.9]()
+[OpenPeripheralCore-1.2.1](http://www.curse.com/mc-mods/minecraft/223008-opencomputers)
 
-[OpenPeripheralCore-1.2.1]()
+[OpenPrinter-0.1.0.130](http://www.curse.com/mc-mods/minecraft/223008-opencomputers)
 
-[OpenPrinter-0.1.0.130]()
+[OpenSecurity-1.0-75](http://www.curse.com/mc-mods/minecraft/223008-opencomputers)
 
-[OpenSecurity-1.0-75]()
+[Opis-1.2.5](http://www.curse.com/mc-mods/minecraft/opis)
 
-[Opis-1.2.3]()
+[Pams HarvestCraft 1.7.10Lb](http://www.curse.com/mc-mods/minecraft/221857-pams-harvestcraft)
 
-[OptiFine_HD_C1]()
+[PowerConverters-3.0.1.37](http://www.curse.com/mc-mods/minecraft/225064-power-converters3)
 
-[Pam's HarvestCraft]()
+[ProgressiveAutomation-1.6.33](http://www.curse.com/mc-mods/minecraft/220606-progressive-automation-early-miner)
 
-[PowerConverters-3.0.1.37]()
+[ProjectRed-4.7.0pre9.92-Base](http://www.curse.com/mc-mods/minecraft/228702-project-red-base)
 
-[ProgressiveAutomation-1.6.29]()
+[ProjectRed-4.7.0pre9.92-Compat](http://www.curse.com/mc-mods/minecraft/229050-project-red-compat)
 
-[ProjectRed-4.7.0pre9.92-Base]()
+[ProjectRed-4.7.0pre9.92-Integration](http://www.curse.com/mc-mods/minecraft/229045-project-red-integration)
 
-[ProjectRed-4.7.0pre9.92-Compat]()
+[ProjectRed-4.7.0pre9.92-Lighting](http://www.curse.com/mc-mods/minecraft/229046-project-red-lighting)
 
-[ProjectRed-4.7.0pre9.92-Integration]()
+[ProjectRed-4.7.0pre9.92-Mechanical](http://www.curse.com/mc-mods/minecraft/229048-project-red-mechanical)
 
-[ProjectRed-4.7.0pre9.92-Lighting]()
+[ProjectRed-4.7.0pre9.92-World](http://www.curse.com/mc-mods/minecraft/229049-project-red-world)
 
+[ProjectRed-4.7.0pre9.92-Fabrication](http://www.curse.com/mc-mods/minecraft/230111-project-red-fabrication)
 
-[ProjectRed-4.7.0pre9.92-Mechanical]()
+[QmunityLib-0.1.114-universal](http://www.curse.com/mc-mods/minecraft/224785-qmunitylib)
 
-[ProjectRed-4.7.0pre9.92-World]()
+[Railcraft-9.8.0.0](http://www.curse.com/mc-mods/minecraft/railcraft)
 
-[QmunityLib-0.1.69-universal]()
+[RandomThings-2.2.4](http://www.curse.com/mc-mods/minecraft/random-things)
 
-[Railcraft-9.8.0.0]()
+[Reliquary-1.2.223](http://www.curse.com/mc-mods/minecraft/reliquary)
 
-[RandomThings-2.2.4]()
+[roguelike-1.3.6.3](http://www.curse.com/mc-mods/minecraft/221585-roguelike-dungeons)
 
-[Reliquary-1.2.223]()
+[RWG-alpha-1.3.2](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281910-teds-world-gen-mods-realistic-world-gen-alpha-1-3)
 
-[roguelike-1.3.6.3]()
+[secretroomsmod-4.7.1.376](http://www.curse.com/mc-mods/minecraft/secretroomsmod)
 
-[RWG-alpha-1.3.2]()
+[StorageDrawers-1.7.5](http://www.curse.com/mc-mods/minecraft/223852-storage-drawers)
 
-[secretroomsmod-4.7.1.376]()
+[StorageDrawers-BiomesOPlenty-1.1.0](http://www.curse.com/mc-mods/minecraft/230832-storage-drawers-biomes-o-plenty-pack)
 
-[StorageDrawers-1.7.5]()
+[StorageDrawers-Misc-1.1.0](http://www.curse.com/mc-mods/minecraft/235539-storage-drawers-misc-pack)
 
-[StorageDrawers-BiomesOPlenty-1.1.0]()
+[Streams-0.1.5](http://www.curse.com/mc-mods/minecraft/229769-streams)
 
-[StorageDrawers-Misc-1.1.0]()
+[Thaumcraft-4.2.3.5](http://www.curse.com/mc-mods/minecraft/223628-thaumcraft)
 
-[Streams-0.1.5]()
+[thaumicenergistics-1.0.0.1](http://www.curse.com/mc-mods/minecraft/223666-thaumic-energistics)
 
-[Thaumcraft-4.2.3.5]()
+[thaumichorizons-1.1.9](http://www.curse.com/mc-mods/minecraft/227914-thaumic-horizons)
 
-[thaumicenergistics-0.8.10.10]()
+[ThaumicTinkerer-2.5-164](http://www.curse.com/mc-mods/minecraft/thaumic-tinkerer)
 
-[thaumichorizons-1.1.6]()
+[ThaumicExploration-1.1-53](http://www.curse.com/mc-mods/minecraft/230969-thaumic-exploration)
 
-[ThaumicTinkerer-2.5-162]()
+[ThermalDynamics-1.1.0-161](http://www.curse.com/mc-mods/minecraft/227443-thermal-dynamics)
 
-[ThermalExpansion-4.0.0B8-23]()
-[ThermalFoundation-1.0.0RC1-13]()
+[ThermalExpansion-4.1.1-237](http://www.curse.com/mc-mods/minecraft/thermalexpansion)
 
-[Translocator-1.1.2.15-universal]()
+[ThermalFoundation-1.2.2-111](http://www.curse.com/mc-mods/minecraft/222880-thermal-foundation)
 
-[twilightforest-2.3.2]()
+[Translocator-1.1.2.15-universal](http://www.curse.com/mc-mods/minecraft/229318-translocators)
 
-[Waila-1.5.8a]()
+[twilightforest-2.3.7](http://www.curse.com/mc-mods/minecraft/227639-the-twilight-forest)
 
-[WailaHarvestability-mc1.7.x-1.1.1]()
+[Waila-1.5.10](http://www.curse.com/mc-mods/minecraft/waila)
 
-[Wawla-1.0.9]()
+[WailaHarvestability-1.1.6](http://www.curse.com/mc-mods/minecraft/waila-harvestability)
 
-[witchery-0.24.1]()
+[Wawla-1.3.3](http://www.curse.com/mc-mods/minecraft/224712-wawla-what-are-we-looking-at)
 
-[worldedit-forge-6.0-beta-01]()
+[witchery-0.24.1](http://www.curse.com/mc-mods/minecraft/witchery)
 
-[WR-CBE-1.4.1.9-universal]()
+[worldedit-forge-6.0-beta-01](http://www.curse.com/bukkit-plugins/minecraft/worldedit)
+
+[WR-CBE-1.4.1.9-universal](http://www.curse.com/mc-mods/minecraft/229314-wr-cbe-universal)
 
 **Server-only**
+
 [AdminCoimmandsToolbox-0.0.2a](http://www.curse.com/mc-mods/minecraft/221584-admin-commands-toolbox)
+
 [Dynmap-2.2-forge-1.7.10](http://www.curse.com/mc-mods/minecraft/dynmapforge)
+
 [fastcraft-1.21](http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820)
+
 [forgeessentials-1.7.10-1.4.3.1021-server](http://www.curse.com/mc-mods/minecraft/forge-essentials-74735)
+
+[Morpheus-1.6.10](http://www.curse.com/mc-mods/minecraft/morpheus)
+
+[MyEssentials-Core-1.7.10-v1.17r-universal](http://www.curse.com/mc-mods/minecraft/224243-myessentials-core)
