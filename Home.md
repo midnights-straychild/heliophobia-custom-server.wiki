@@ -260,6 +260,8 @@
 
 [Draconic-Evolution-1.7.10-1.0.2-Snapshot_9](http://www.curse.com/mc-mods/minecraft/223565-draconic-evolution#t1:other-downloads)
 
+[EnderCore-1.7.10-0.2.0.31_beta](http://www.curse.com/mc-mods/minecraft/231868-endercore)
+
 **Server-only**
 
 [AdminCoimmandsToolbox-0.0.2a](http://www.curse.com/mc-mods/minecraft/221584-admin-commands-toolbox)
